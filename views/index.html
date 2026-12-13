@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+    <main class="page-container">
+
+        <section class="calculator-card">
+
+            <div class="top-label">
+                <span class="status-dot"></span>
+                HEALTH & WELLNESS
+            </div>
+
+            <div class="heading">
+                <h1>BMI Calculator</h1>
+                <p>Understand your body. Take control of your health.</p>
+            </div>
+
+            <form action="/calculate-bmi" method="POST">
+
+                <div class="input-group">
+                    <label for="weight">Your weight</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="number"
+                            id="weight"
+                            name="weight"
+                            placeholder="Enter your weight"
+                            min="0.01"
+                            step="any"
+                            required
+                        >
+                        <span class="unit">KG</span>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="height">Your height</label>
+                    <div class="input-wrapper">
+                        <input
+                            type="number"
+                            id="height"
+                            name="height"
+                            placeholder="Enter your height"
+                            min="0.01"
+                            step="any"
+                            required
+                        >
+                        <span class="unit">M</span>
+                    </div>
+                </div>
+
+                <button type="submit">
+                    Calculate my BMI
+                    <span class="button-arrow">→</span>
+                </button>
+
+            </form>
+
+            <div class="divider"></div>
+
+            <div class="info-section">
+                <h3>BMI Categories</h3>
+
+                <div class="category-list">
+                    <div class="category-item">
+                        <span class="category-indicator underweight"></span>
+                        <span>Underweight</span>
+                        <span class="category-range">Below 18.5</span>
+                    </div>
+
+                    <div class="category-item">
+                        <span class="category-indicator normal"></span>
+                        <span>Normal</span>
+                        <span class="category-range">18.5 – 24.9</span>
+                    </div>
+
+                    <div class="category-item">
+                        <span class="category-indicator overweight"></span>
+                        <span>Overweight</span>
+                        <span class="category-range">25 – 29.9</span>
+                    </div>
+
+                    <div class="category-item">
+                        <span class="category-indicator obese"></span>
+                        <span>Obese</span>
+                        <span class="category-range">30 and above</span>
+                    </div>
+                </div>
+            </div>
+
+            <p class="disclaimer">
+                BMI is an estimation and does not replace professional medical advice.
+            </p>
+
+        </section>
+
+        <footer class="page-footer">
+            YOUR HEALTH JOURNEY STARTS HERE
+        </footer>
+
+    </main>
+
+</body>
+</html>
+
